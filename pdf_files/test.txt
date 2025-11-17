@@ -1,0 +1,8 @@
+# Test PDF File
+This is a placeholder for testing the download system.
+Place your actual PDF files here with the exact names from data_sekolah.json
+
+For example:
+- Daftar_Peserta_SMP_Swasta_Sutomo_1_Medan.pdf
+- Daftar_Peserta_SMAS_Wage_Rudolf_Supratman_2_Medan.pdf
+etc.
